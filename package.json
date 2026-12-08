@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "css": "tailwindcss -i ./public/assets/css/input.css -o ./public/assets/css/app.css --watch",
+    "css:build": "tailwindcss -i ./public/assets/css/input.css -o ./public/assets/css/app.css --minify",
+    "assets:build": "npm run css:build && node scripts/copy-chart.js"
+  },
+  "devDependencies": {
+    "chart.js": "4.4.7",
+    "gsap": "3.12.5",
+    "tailwindcss": "^3.4"
+  }
+}
